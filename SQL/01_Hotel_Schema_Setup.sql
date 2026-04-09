@@ -1,0 +1,1 @@
+-- for sqlite, remove any mysql-specific things like AUTO_INCREMENT, YEAR(), MONTH(), etc.
